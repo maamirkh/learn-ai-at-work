@@ -169,7 +169,7 @@ def cmd_inspect(a):
 def cmd_selftest(a):
     """Make small files with known mistakes, run each command on them and check each mistake is caught."""
     d = tempfile.mkdtemp(prefix="checker-selftest-")
-    w = lambda n, t: open(os.path.join(d, n), "w").write(t)
+    w = lambda n, t: open(os.path.join(d, n), "w", encoding="utf-8").write(t)
     w("good.csv", "invoice_no,amount_open,due_date,days_overdue,age_band\nA1,100.00,2026-10-01,32,31-60\nA2,250.50,2026-10-20,13,1-30\nA3,49.50,2026-11-10,0,not yet due\n")
     w("bad.md", "| Invoice | Amount open |\n| --- | --- |\n| A1 | 100.00 |\n| A2 | 205.50 |\n| A2 | 205.50 |\n| A9 | 10.00 |\n")
     w("ages.csv", "invoice_no,amount_open,due_date,days_overdue,age_band\nA1,100.00,2026-10-01,30,1-30\n")
@@ -178,7 +178,7 @@ def cmd_selftest(a):
     w("matches.csv", "payment_id,invoice_no,amount_applied\nP1,A1,60.00\nP1,A1,60.00\nP1,A7,5.00\n")
     w("report.md", "Overdue total 350.50. Unknown 999.99.\n")
     me = os.path.abspath(__file__)
-    run = lambda *x: subprocess.run([sys.executable, me, *x], cwd=d, capture_output=True, text=True).stdout
+    run = lambda *x: subprocess.run([sys.executable, me, *x], cwd=d, capture_output=True, text=True, encoding="utf-8").stdout
     cases = [
         ("total finds the sum", run("total", "good.csv", "--sum", "amount_open"), "400.00"),
         ("compare finds a changed amount", run("compare", "bad.md", "good.csv", "--key", "Invoice", "--key2", "invoice_no", "--value", "Amount open", "--value2", "amount_open"), "A2: `Amount open` is '205.50'"),
@@ -197,11 +197,11 @@ def cmd_selftest(a):
     w("step-99-test/README.md", "# Step 99\n\n## What you will make\n\n- `work/log.md`: the log\n- `work/missing.md`: a file not made\n\n## Key concepts\n")
     w("step-99-test/work/log.md", "| Check | How I checked | Result |\n| --- | --- | --- |\n| One | looked | fine |\n| Two | looked | |\n")
     run("total", "good.csv", "--sum", "amount_open", "--save", "step-99-test/work/report.md")
-    t = open(os.path.join(d, "step-99-test/work/report.md")).read()
-    open(os.path.join(d, "step-99-test/work/report.md"), "w").write(t.replace("400.00", "400.01", 1))
+    t = open(os.path.join(d, "step-99-test/work/report.md"), encoding="utf-8").read()
+    open(os.path.join(d, "step-99-test/work/report.md"), "w", encoding="utf-8").write(t.replace("400.00", "400.01", 1))
     sc = run("stepcheck", "step-99-test")
     run("stepcheck", "step-99-test", "--save", "step-99-test/work/step-check.md")
-    with open(os.path.join(d, "step-99-test/work/step-check.md"), "a") as fh: fh.write("\n## Claude's review: leads to check yourself\n\n- [ ] A lead.\n")
+    with open(os.path.join(d, "step-99-test/work/step-check.md"), "a", encoding="utf-8") as fh: fh.write("\n## Claude's review: leads to check yourself\n\n- [ ] A lead.\n")
     sc2 = run("stepcheck", "step-99-test")
     os.makedirs(os.path.join(d, "step-98-test", "work", "runs", "claude")); os.makedirs(os.path.join(d, "step-98-test", "work", "mock"))
     w("step-98-test/README.md", "# Step 98\n\n## Learn first\n\n- a lesson with no round\n\n## What you will make\n\nAll in this step's `work/` folder:\n\n- `plan.md`: the plan\n- `runs/claude/`: the run (and `runs/chatgpt/`, if you also run it in ChatGPT)\n- `work/mock/`: your answers (`my-answers.md`) and your `review.md`\n\n## Key concepts\n")
@@ -510,6 +510,9 @@ def stepcheck_report(step):
     return rep
 
 def main():
+    # Windows consoles default to an old encoding that cannot print characters such as the plus sign in reports.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"): stream.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description="work-checker: arithmetic and comparisons, no AI.")
     sub = ap.add_subparsers(dest="cmd", required=True)
     def common(p): p.add_argument("--save", help="also save the report as this Markdown file")
