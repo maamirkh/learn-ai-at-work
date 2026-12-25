@@ -17,20 +17,20 @@ Checked on 2026-12-23 with the work-checker skill (second run, after new log row
 
 ### Check it
 
-- [ ] **The figures tie out: evidence found.** "checker-figures.md ko mai ne figures.csv se match kiya hai … Sum of `amount_open` 36,878.25" (`work/my-checks.md`, line 5), and "total step-03 checker-payment.md se match karte hain" (line 9).
-- [ ] **The edges are right: evidence found.** "INV-4197 figures.csv mai nahi hai" (line 6), "INV-4247 ki baqi raqam rosa ki file se match karte hain" (line 7), "INV-4199 disputed hi hai" (line 8).
-- [ ] **Every age, and the rule behind them: evidence found.** "exceptions 0 hain. INV-4245 check ki hai, due date 10-31-2026 hai aur overdue 2 days hain" (line 10). On the rule (line 38): "baqi dono theek hain".
-- [ ] **The sheet uses formulas: evidence found.** "yeh formula show hota hai B12 par click karne par" (line 11), and Harbourline's 10,211.79 against Step 00 (line 12).
-- [ ] **Each deliverable matches the checked figures: evidence found.** "memo ke owe aur overdue figures my-checks.md ki 1st row se match karte hain" (line 17), "slides 2,3 aur 4 ke figure bilkul theek han mai ne check karliye hain" (line 25).
-- [ ] **The memo's policy claims hold: evidence found.** "credit-and-collection-policy.md mai yeh ssab mojod hai" with five phrases from section 5 (line 18), and point 3 on section 4.3 (line 35).
-- [ ] **All three private, and the copies match: evidence found.** "share par click karke "only you" hai" (line 28) and "files check karli hain, total owed bilkul theek hain" (line 29). For the two copies saved again later: "dono files mai figure 36878.25 hai" (line 37).
-- [ ] **The rule works: evidence found in the log; the instructions themselves can't be seen from the files.** Before (line 32), after (line 33), and after tightening: "source line mai "2 November 2026" mojood hai" (line 34).
+- [ ] **The figures tie out: evidence found.** "I matched checker-figures.md with figures.csv. … Sum of `amount_open` 36,878.25" (`work/my-checks.md`, line 5), and "the total matches step-03's checker-payment.md" (line 9).
+- [ ] **The edges are right: evidence found.** "INV-4197 is not in figures.csv" (line 6), "The amount left on INV-4247 matches Rosa's file" (line 7), "INV-4199 is disputed" (line 8).
+- [ ] **Every age, and the rule behind them: evidence found.** "there are 0 exceptions. I checked INV-4245, the due date is 10-31-2026 and it is 2 days overdue" (line 10). On the rule (line 38): "the other two are right".
+- [ ] **The sheet uses formulas: evidence found.** "the formula shows when I click on B12" (line 11), and Harbourline's 10,211.79 against Step 00 (line 12).
+- [ ] **Each deliverable matches the checked figures: evidence found.** "the memo's owed and overdue figures match the 1st row of my-checks.md" (line 17), "the figures on slides 2, 3 and 4 are exactly right, I have checked them" (line 25).
+- [ ] **The memo's policy claims hold: evidence found.** "all of these are in credit-and-collection-policy.md" with five phrases from section 5 (line 18), and point 3 on section 4.3 (line 35).
+- [ ] **All three private, and the copies match: evidence found.** "by clicking Share, it is "only you"" (line 28) and "I have checked the files, the total owed is exactly right" (line 29). For the two copies saved again later: "the figure in both files is 36878.25" (line 37).
+- [ ] **The rule works: evidence found in the log; the instructions themselves can't be seen from the files.** Before (line 32), after (line 33), and after tightening: ""2 November 2026" is in the source line" (line 34).
 
 ### Submission checklist
 
 - [ ] **`work/claude/` with `figures.csv` and the three copies: evidence found** (`work/step-check.md`, Files the step asks for).
 - [ ] **`my-checks.md`, every check and change with your result: evidence found.** No row is without a result. Rows to read again:
-  - Lines 38 and 39 share one short result, "baqi dono theek hain", for the age rule and for F1. Check that you meant these two.
+  - Lines 38 and 39 share one short result, "the other two are right", for the age rule and for F1. Check that you meant these two.
   - Lines 23 and 27 give only the heading's words ("Monday meeting About Customers", "What customers owe And Overdue"). They don't say what you found, for example that nothing else on the slide changed.
 - [ ] **Checked (column sum, step 03 total, edges, one age, each deliverable): evidence found** (lines 5 to 10, 12, 17, 25).
 - [ ] **Your fourth rule: can't tell from the files.** It is in the project's settings, outside the folder.
