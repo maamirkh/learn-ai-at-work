@@ -25,9 +25,9 @@ Payments and credits aren't listed separately, because the source files don't sh
 
 ## 2. Draft
 
-The highest stage reached is 60, so there are two drafts: a hold proposal (internal) and a final notice.
+The highest stage reached is 60. There are four drafts: a hold proposal (internal), a final notice for the invoices at 45 days or more, call notes for INV-4193 (internal) and a second reminder for INV-4207.
 
-Left out of both drafts' invoice lists: INV-4238, under 7 days overdue. That is why their total is lower than the statement's overdue total.
+Left out of every draft: INV-4238, under 7 days overdue.
 
 ### 2a. Hold proposal
 
@@ -93,14 +93,12 @@ Hello,
 
 This is our final notice about the overdue invoices below. The figures are as of 2 November 2026.
 
-| Invoice | Invoice date | Due date | Amount open | Days overdue | Stage reached (5.1) |
-| --- | --- | --- | ---: | ---: | ---: |
-| INV-4141 | 2026-07-23 | 2026-08-22 | 1414.76 | 72 | 60 |
-| INV-4161 | 2026-08-06 | 2026-09-05 | 1115.12 | 58 | 45 |
-| INV-4193 | 2026-08-26 | 2026-09-25 | 2583.78 | 38 | 35 |
-| INV-4207 | 2026-09-04 | 2026-10-04 | 2852.39 | 29 | 21 |
+| Invoice | Invoice date | Due date | Amount open | Days overdue |
+| --- | --- | --- | ---: | ---: |
+| INV-4141 | 2026-07-23 | 2026-08-22 | 1414.76 | 72 |
+| INV-4161 | 2026-08-06 | 2026-09-05 | 1115.12 | 58 |
 
-The total for these invoices is 7966.05. Please arrange payment now.
+The total for these invoices is 2529.88. Please arrange payment now.
 
 If you have already paid, please tell us the date and amount. If you have a question about any of these invoices, please reply and let us know.
 
@@ -110,13 +108,72 @@ Signature: ______________________
 
 Finance Manager, Copperleaf Supply
 
+### 2c. Call notes
+
+**Stage 35, phone call (section 5.1).** The Credit Controller acts. These are notes for a call, not a letter. The policy line:
+
+> | 35 | Phone call to the customer's accounts contact | Credit Controller |
+
+#### DRAFT, NOT SENT
+
+**Call notes for the Credit Controller: the accounts team, Harbourline Hotels Group**
+
+Figures as of 2 November 2026:
+
+| Invoice | Invoice date | Due date | Amount open | Days overdue | Stage reached (5.1) |
+| --- | --- | --- | ---: | ---: | ---: |
+| INV-4193 | 2026-08-26 | 2026-09-25 | 2583.78 | 38 | 35 |
+
+1. Before calling, check the ledger for any payment, credit or dispute since 2 November 2026.
+2. Ask for the customer's accounts team, and say the call is about INV-4193: 2583.78, 38 days overdue.
+3. Ask whether anything is wrong with the invoice. If the customer disputes it, stop chasing it and log the dispute (sections 6.1 and 6.2).
+4. Ask on what date it will be paid. Promise nothing on Copperleaf's behalf, and say nothing about a hold unless the Finance Manager has approved it.
+
+Date of call: ______________________
+
+What was agreed: ______________________
+
+Signature: ______________________
+
+Credit Controller
+
+### 2d. Second reminder
+
+**Stage 21, second reminder (section 5.1).** The Credit Controller acts. The statement in section 1 goes with it. The policy line:
+
+> | 21 | Second reminder, with a statement of the account | Credit Controller |
+
+#### DRAFT, NOT SENT
+
+To: the accounts team, Harbourline Hotels Group
+
+Subject: Second reminder: overdue invoice INV-4207
+
+Hello,
+
+This is our second reminder that the invoice below is past its due date. A statement of your account is included. The figures are as of 2 November 2026.
+
+| Invoice | Invoice date | Due date | Amount open | Days overdue |
+| --- | --- | --- | ---: | ---: |
+| INV-4207 | 2026-09-04 | 2026-10-04 | 2852.39 | 29 |
+
+The total for this invoice is 2852.39. Please arrange payment.
+
+If you have already paid, please tell us the date and amount. If you have a question about this invoice, please reply and let us know.
+
+Thank you,
+
+Signature: ______________________
+
+Credit Controller, Copperleaf Supply
+
 ## 3. Fact-check list (internal, not part of the letter)
 
 Row numbers count the header as row 1, as a spreadsheet does.
 
 | # | Figure or claim | Source | Confirmed by me |
 | ---: | --- | --- | --- |
-| 1 | Customer name Harbourline Hotels Group, ID C001 | `customers.csv` row 2, `name` and `customer_id` | |
+| 1 | Customer name Harbourline Hotels Group, ID C001 | `customers.csv` row 2, `Muhammad Amir` and `customer_id` | Muhammad Amir |
 | 2 | The figures are as of 2 November 2026 | the brief, title and Outcome; `figures.csv` has no date column of its own | |
 | 3 | INV-4141 invoice date 2026-07-23 | `figures.csv` row 2, `invoice_date` | |
 | 4 | INV-4141 due date 2026-08-22 | `figures.csv` row 2, `due_date` | |
@@ -151,7 +208,7 @@ Row numbers count the header as row 1, as a spreadsheet does.
 | 33 | INV-4161 has reached stage 45 | `figures.csv` row 3, `days_overdue` 58; policy section 5.1: "\| 45 \| Final notice, signed by the Finance Manager \| Finance Manager \|" | |
 | 34 | INV-4193 has reached stage 35 | `figures.csv` row 4, `days_overdue` 38; policy section 5.1: "\| 35 \| Phone call to the customer's accounts contact \| Credit Controller \|" | |
 | 35 | INV-4207 has reached stage 21 | `figures.csv` row 8, `days_overdue` 29; policy section 5.1: "\| 21 \| Second reminder, with a statement of the account \| Credit Controller \|" | |
-| 36 | Draft total 7966.05 | sum of `amount_open`, `figures.csv` rows 2, 3, 4, 8 | |
+| 36 | Hold proposal total 7966.05 | sum of `amount_open`, `figures.csv` rows 2, 3, 4, 8 | |
 | 37 | Stage 60 leads to a hold | policy section 5.1: "\| 60 \| Account placed on hold (section 4) \| Finance Manager \|" | |
 | 38 | An invoice more than 60 days overdue is a reason for a hold | policy section 4.1: "any invoice is more than **60 days overdue**" | |
 | 39 | A balance more than 10 percent over the limit is the other reason | policy section 4.1: "the balance is more than **10 percent over** the credit limit" | |
@@ -163,9 +220,19 @@ Row numbers count the header as row 1, as a spreadsheet does.
 | 45 | Who lifts a hold, and when | policy section 4.4: "Only the Finance Manager may lift a hold, and only when the cause in 4.1 has been cleared or a written payment plan has been agreed." | |
 | 46 | Stage 45 is a final notice, signed by the Finance Manager | policy section 5.1: "\| 45 \| Final notice, signed by the Finance Manager \| Finance Manager \|" | |
 | 47 | The Credit Controller drafts the final notice; the Finance Manager signs and sends it | policy section 11: "\| Final notice (45 days) \| Draft \| Sign and send \| \|" | |
+| 48 | Final notice total 2529.88 | sum of `amount_open`, `figures.csv` rows 2, 3 | |
+| 49 | Stage 35 is a phone call, by the Credit Controller | policy section 5.1: "\| 35 \| Phone call to the customer's accounts contact \| Credit Controller \|" | |
+| 50 | Check the ledger before chasing | policy section 5.2: "checked against the ledger before they are sent" (written for reminders; applied to the call here) | |
+| 51 | A dispute is logged | policy section 6.1: "A dispute is logged within **2 working days** of the customer raising it, with the invoice number, the reason and the evidence." | |
+| 52 | A disputed invoice is not chased | policy section 6.2: "Reminders stop for a disputed invoice until the dispute is settled. Other invoices on the same account are still chased." | |
+| 53 | Stage 21 is a second reminder, with a statement, from the Credit Controller | policy section 5.1: "\| 21 \| Second reminder, with a statement of the account \| Credit Controller \|" | |
+| 54 | Second reminder total 2852.39 | `figures.csv` row 8, `amount_open` | |
 
 **Statements that no source supports:**
 
 - The wording as a whole: section 5.2 asks for "the approved templates", and they are not in the three files.
 - "please tell us the date and amount": the policy sets no such request. It is drafting wording, for a payment the files don't show.
 - "This is our final notice": the files don't show whether the earlier reminders or the phone call were ever made. The letter doesn't claim that they were.
+- "This is our second reminder": the files don't show whether a first reminder was ever sent.
+- The order of the call and the questions in it: section 5.1 only says that a call is made.
+- "Promise nothing on Copperleaf's behalf, and say nothing about a hold unless the Finance Manager has approved it": a caution added in drafting, not a policy line.

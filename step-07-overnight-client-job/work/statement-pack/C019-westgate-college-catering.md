@@ -39,10 +39,10 @@ Hello,
 
 This is a friendly reminder that the invoices below are past their due dates. The figures are as of 2 November 2026.
 
-| Invoice | Invoice date | Due date | Amount open | Days overdue | Stage reached (5.1) |
-| --- | --- | --- | ---: | ---: | ---: |
-| INV-4224 | 2026-09-18 | 2026-10-18 | 3037.99 | 15 | 7 |
-| INV-4231 | 2026-09-24 | 2026-10-24 | 941.00 | 9 | 7 |
+| Invoice | Invoice date | Due date | Amount open | Days overdue |
+| --- | --- | --- | ---: | ---: |
+| INV-4224 | 2026-09-18 | 2026-10-18 | 3037.99 | 15 |
+| INV-4231 | 2026-09-24 | 2026-10-24 | 941.00 | 9 |
 
 The total for these invoices is 3978.99. Please arrange payment.
 
@@ -60,7 +60,7 @@ Row numbers count the header as row 1, as a spreadsheet does.
 
 | # | Figure or claim | Source | Confirmed by me |
 | ---: | --- | --- | --- |
-| 1 | Customer name Westgate College Catering, ID C019 | `customers.csv` row 20, `name` and `customer_id` | |
+| 1 | Customer name Westgate College Catering, ID C019 | `customers.csv` row 20, `name` and `customer_id` | Muhammad Amir |
 | 2 | The figures are as of 2 November 2026 | the brief, title and Outcome; `figures.csv` has no date column of its own | |
 | 3 | INV-4224 invoice date 2026-09-18 | `figures.csv` row 12, `invoice_date` | |
 | 4 | INV-4224 due date 2026-10-18 | `figures.csv` row 12, `due_date` | |

@@ -38,9 +38,9 @@ Hello,
 
 This is a friendly reminder that the invoice below is past its due date. The figures are as of 2 November 2026.
 
-| Invoice | Invoice date | Due date | Amount open | Days overdue | Stage reached (5.1) |
-| --- | --- | --- | ---: | ---: | ---: |
-| INV-4221 | 2026-09-17 | 2026-10-17 | 1487.44 | 16 | 7 |
+| Invoice | Invoice date | Due date | Amount open | Days overdue |
+| --- | --- | --- | ---: | ---: |
+| INV-4221 | 2026-09-17 | 2026-10-17 | 1487.44 | 16 |
 
 The total for this invoice is 1487.44. Please arrange payment.
 
@@ -58,7 +58,7 @@ Row numbers count the header as row 1, as a spreadsheet does.
 
 | # | Figure or claim | Source | Confirmed by me |
 | ---: | --- | --- | --- |
-| 1 | Customer name Maple Court Care Home, ID C024 | `customers.csv` row 25, `name` and `customer_id` | |
+| 1 | Customer name Maple Court Care Home, ID C024 | `customers.csv` row 25, `name` and `customer_id` | Muhammad Amir |
 | 2 | The figures are as of 2 November 2026 | the brief, title and Outcome; `figures.csv` has no date column of its own | |
 | 3 | INV-4221 invoice date 2026-09-17 | `figures.csv` row 11, `invoice_date` | |
 | 4 | INV-4221 due date 2026-10-17 | `figures.csv` row 11, `due_date` | |

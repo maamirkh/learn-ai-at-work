@@ -34,7 +34,7 @@ Row numbers count the header as row 1, as a spreadsheet does.
 
 | # | Figure or claim | Source | Confirmed by me |
 | ---: | --- | --- | --- |
-| 1 | Customer name Brickyard Bistro, ID C004 | `customers.csv` row 5, `name` and `customer_id` | |
+| 1 | Customer name Brickyard Bistro, ID C004 | `customers.csv` row 5, `name` and `customer_id` | Muhammad Amir |
 | 2 | The figures are as of 2 November 2026 | the brief, title and Outcome; `figures.csv` has no date column of its own | |
 | 3 | INV-4199 invoice date 2026-08-31 | `figures.csv` row 6, `invoice_date` | |
 | 4 | INV-4199 due date 2026-09-30 | `figures.csv` row 6, `due_date` | |

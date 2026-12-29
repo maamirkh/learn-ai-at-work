@@ -22,11 +22,11 @@ Row numbers count the header as row 1, as a spreadsheet does.
 | ---: | --- | --- | --- |
 | 1 | **INV-4199, Brickyard Bistro (C004), 1084.06, in dispute** | Not chased (section 6.2). The files don't say what the dispute is about or whether it was logged within 2 working days (section 6.1). The Credit Controller to settle or progress it. | `figures.csv` row 6 |
 | 2 | **Harbourline (C001): approve the hold or not** | The proposal is ready. The Finance Manager decides, and the Owner is told the same day, because the limit is above 10,000 (section 4.3). | `figures.csv` row 2; `customers.csv` row 2 |
-| 3 | **Harbourline (C001): the final notice** | The Finance Manager signs and sends it (section 11). As the brief asks, it lists all four invoices 7 or more days overdue, but only INV-4141 and INV-4161 have reached 45 days. INV-4193 is at the phone-call stage and INV-4207 at the second reminder. Decide whether "final notice" should cover all four, and whether the customer should see the stage column. | `figures.csv` rows 2, 3, 4, 8 |
+| 3 | **Harbourline (C001): the final notice** | The Finance Manager signs and sends it (section 11). It covers only INV-4141 and INV-4161, the two at 45 days or more. INV-4193 has its own call notes and INV-4207 its own second reminder. Section 5.1 doesn't say how to combine stages for one customer: decide whether Harbourline should get all three. | `figures.csv` rows 2, 3, 4, 8 |
 | 4 | **Harbourline (C001): account status** | The customer list shows "Active - under review". The files don't say who is reviewing it or why. Find out before the hold or the notice goes ahead. | `customers.csv` row 2, `account_status` |
 | 5 | **Earlier reminders** | The files don't show which reminders or calls were already made. The drafts don't claim any were. Check the history, above all before the final notice. | `figures.csv` rows 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14 |
 | 6 | **Payments since 2 November 2026** | The figures stop at that date. Check each invoice against the ledger before anything is sent (section 5.2). | `figures.csv` rows 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14 |
-| 7 | **Letter templates** | Section 5.2 asks for "the approved templates", which are not in the files. Compare the wording with them. | `figures.csv` rows 2, 3, 4, 8, 9, 10, 11, 12, 13, 14 |
+| 7 | **Letter templates** | Section 5.2 asks for "the approved templates", which are not in the files. Compare the wording with them. | `figures.csv` rows 2, 3, 8, 9, 10, 11, 12, 13, 14 |
 | 8 | **Currency** | No file names a currency, so the letters show plain amounts. Add it before sending. | `figures.csv`, `amount_open`, all rows |
 
 ## 3. Customers
@@ -89,3 +89,11 @@ The figures are as of Monday 2 November 2026.
 - **The hold day.** Section 5.1 says 60 days and section 4.1 says more than 60. It changes nothing here, because INV-4141 is 72 days overdue, but an invoice at exactly 60 days would need a decision.
 - **The final notice.** I listed all four invoices, as rule 2 asks, although two haven't reached 45 days (section 2, point 3).
 - **The points in section 2 that these files can't answer:** Harbourline's "under review" status, earlier reminders, payments since 2 November, the approved templates and the currency.
+
+## 7. Corrections after the run
+
+Made on 28 December 2026, after the second opinion in `work/chatgpt-review.md`. Section 6 is the run's own record and is unchanged, so its note on the final notice describes the pack before these corrections. No figure, stage or total in sections 1, 3 and 4 changed.
+
+- **C001:** the final notice now covers only INV-4141 and INV-4161, total 2529.88 (it listed four invoices, total 7966.05). Added call notes for INV-4193 and a second reminder for INV-4207.
+- **C001, C010, C019, C024, C025 and C030:** the internal column "Stage reached (5.1)" was removed from the customer letters. It stays in internal notes.
+- **Section 2 above:** point 3 was rewritten, and `figures.csv` row 4 was taken out of point 7, to match.
