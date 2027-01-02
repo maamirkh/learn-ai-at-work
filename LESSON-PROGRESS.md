@@ -1,0 +1,8 @@
+# Lesson progress
+
+- Step: 09, One Setup for the Month-End
+- Last piece finished: instructions 1 to 7, the approval, the must-read lesson, the Check yourself round (4 of 6 and 3 of 11 alone; then all cases together) and the teacher conversation
+- Next: NOTES.md: route, hours (8 so far; update at the end), Check yourself and the final assessment (parts A to F) are done; the six core discussion questions are done; the reflection and the step check are done (work/step-check.md and its review); the learner commits and pushes step 09 now WITHOUT the tag and records the video later. Still to do before the tag: rehearse the four parts of the defence (SUBMITTING section 10), one at a time, the learner's own words only (part 1: what does your setup do, and what will you show on screen); record it; final hours in NOTES.md; name the sections to re-read; rerun the step check; commit; tag that commit milestone-1-done; push; submit the form
+- Check again: the sorting method lives in the skill, the rules in the instructions; an approval must also say what to do (send it); the limit is the reading hours, not the setup; news of a change is not the change (a run writes the pieces); reading a long case (last line first, then the deciding facts); when a job is too small for a setup; a sample of 20 is not proof; unallocated (a payment) or disputed (an invoice), and who may confirm a short payment; a part-applied payment and one payment for two invoices; invoice amount or amount still open; two tools agreeing is not proof; followed or enforced (step 08); who may do what (Rosa, Ben)
+- Still missing: the separate Check yourself score for each domain in step 08's NOTES.md
+- Teaching: Roman Urdu, short questions, everyday examples
